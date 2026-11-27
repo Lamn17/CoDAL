@@ -1,0 +1,39 @@
+model:
+  backbone: "ViT-B/16"
+  method: "maple"
+  n_ctx: 2
+  ctx_init: ""
+  prompt_depth: 9
+
+training:
+  epochs: 100
+  batch_size: 32
+  learning_rate: 0.0025
+  weight_decay: 0.0005
+  momentum: 0.9
+  optimizer: "SGD"
+  device: "cuda:0"
+  precision: "fp32"
+
+active_learning:
+  strategy: "coreset"
+  allow_random_init: true
+  num_rounds: 5
+  budget_per_round: 0.01
+  reinit_each_round: true
+
+data:
+  dataset_name: "DTD"
+  root: "datasets/DTD"
+  num_workers: 16
+  seed: 1
+  clip_mean: [0.48145466, 0.4578275, 0.40821073]
+  clip_std: [0.26862954, 0.26130258, 0.27577711]
+
+logging:
+  output_dir: "outputs"
+  interval: 10
+
+checkpoint:
+  enabled: true
+  cache_dir: "checkpoints"

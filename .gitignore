@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+/datasets/
+/.datasets/
+*.zip
+
+.codex
+paper.*
+kaggle_upload
+
+/models
+/checkpoints
+outputs
+full_logs
+
+# Local experiment outputs and motivation figure script
+/artifacts/
+/fig1_motivation.py
+
+.syk4y-temp/

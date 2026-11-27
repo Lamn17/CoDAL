@@ -1,0 +1,24 @@
+[project]
+name = "novamix"
+version = "0.1.0"
+description = "Active Learning for Vision-Language Models"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gdown>=6.0.0",
+    "huggingface>=0.0.1",
+    "kaggle>=2.1.0",
+    "rich>=15.0.0",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "openai-clip>=1.0.1",
+    "matplotlib>=3.0.0",
+    "scikit-learn>=1.0.0",
+    "seaborn>=0.13.2",
+    "numpy>=1.26.0",
+    "pyyaml>=6.0",
+    "opencv-python>=4.12.0",
+    "setuptools>=75.0.0",
+    "wrapt>=2.1.2",
+    "open-clip-torch>=3.3.0",
+]
